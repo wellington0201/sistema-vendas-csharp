@@ -1,0 +1,16 @@
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\bin\Debug\net10.0-windows\Exercicio-RegistrodeVenda.exe
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\bin\Debug\net10.0-windows\Exercicio-RegistrodeVenda.deps.json
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\bin\Debug\net10.0-windows\Exercicio-RegistrodeVenda.runtimeconfig.json
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\bin\Debug\net10.0-windows\Exercicio-RegistrodeVenda.dll
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\bin\Debug\net10.0-windows\Exercicio-RegistrodeVenda.pdb
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio_RegistrodeVenda.Form1.resources
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.csproj.GenerateResource.cache
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.AssemblyInfoInputs.cache
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.AssemblyInfo.cs
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.csproj.CoreCompileInputs.cache
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.dll
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\refint\Exercicio-RegistrodeVenda.dll
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.pdb
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\Exercicio-RegistrodeVenda.genruntimeconfig.cache
+C:\Users\welli\OneDrive\Área de Trabalho\C#\Exercicio-RegistrodeVenda\Exercicio-RegistrodeVenda\obj\Debug\net10.0-windows\ref\Exercicio-RegistrodeVenda.dll
